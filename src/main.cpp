@@ -2,6 +2,7 @@
 #include <WiFi.h>
 #include <HTTPClient.h>
 #include <DHT.h>
+#include "credenciais.h" // rede e senha do WiFi, veja credenciais.exemplo.h
 
 #define DHTPIN 4
 #define DHTTYPE DHT11
@@ -10,9 +11,6 @@ DHT dht(DHTPIN, DHTTYPE);
 #define TRIG 21
 #define ECHO 18
 #define LED 33
-
-const char* ssid = "NOME_DA_REDE";
-const char* password = "SENHA_DA_REDE";
 
 const char* serverUrl = "http://172.22.0.99:5000/dados";
 
